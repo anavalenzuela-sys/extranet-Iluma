@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>extranet | Iluma</title>
+  <link rel="shortcut icon" href="https://iluma.bio/hubfs/Favicon%20-%20Iluma.png">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Roboto', Helvetica, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ── Header ── */
+    .header {
+      background: #19322F;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 20px;
+    }
+
+    .header img {
+      width: 200px;
+      height: auto;
+    }
+
+    /* ── Forest image section ── */
+    .forest-section {
+      background: linear-gradient(to bottom, #CBD6E2, #EAF0F6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .forest-section img {
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ── Buttons section ── */
+    .buttons-section {
+      background: #19322F;
+      padding: 60px 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex: 1;
+    }
+
+    .buttons-grid {
+      display: flex;
+      gap: 32px;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      max-width: 960px;
+      width: 100%;
+    }
+
+    .btn-card {
+      background: #ffffff;
+      border: 14px solid #ffffff;
+      border-radius: 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: #666666;
+      font-family: Helvetica, sans-serif;
+      font-size: 18px;
+      font-weight: normal;
+      padding: 16px 32px;
+      min-width: 200px;
+      text-align: center;
+      transition: color 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-card:hover {
+      color: #19322F;
+    }
+
+    @media (max-width: 640px) {
+      .buttons-grid { flex-direction: column; gap: 20px; }
+      .btn-card { width: 100%; max-width: 300px; }
+      .header img { width: 150px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <img
+      src="https://iluma.bio/hs-fs/hubfs/Logo%20Iluma%20blanco.png?width=200&height=113&name=Logo%20Iluma%20blanco.png"
+      alt="Logo Iluma"
+      loading="lazy"
+    >
+  </header>
+
+  <!-- Forest image -->
+  <section class="forest-section">
+    <img
+      src="https://iluma.bio/hubfs/Fondo%20bosque-1.png"
+      alt="Fondo bosque"
+      loading="lazy"
+    >
+  </section>
+
+  <!-- Buttons -->
+  <section class="buttons-section">
+    <div class="buttons-grid">
+      <a class="btn-card" href="https://lims-squadra.us.auth0.com/login?state=hKFo2SBYYUJBUkNRbEl5VGFwMmkyVDRyTWZtNU13Q0sxWTU0YaFupWxvZ2luo3RpZNkgRmFGdU5abkNpcVR1dnlDNW8wUjJmM040TEVWc0VXRTKjY2lk2SBYUENra3l6QVFyMm8zTlBHUTRwR1ZMSzRpd0NXSEppaA&client=XPCkkyzAQr2o3NPGQ4pGVLK4iwCWHJih&protocol=oauth2&prompt=login&scope=openid%20email%20profile&response_type=code&redirect_uri=https%3A%2F%2Fpremexsquadra.vercel.app%2Fapi%2Fauth%2Fcallback%2Fauth0" rel="noopener">
+        Squadra
+      </a>
+      <a class="btn-card" href="https://premex-ri4gicpx-portal-proveedores-approuter.cfapps.us10.hana.ondemand.com/app/index.html#" rel="noopener">
+        Portal de proveedores
+      </a>
+      <a class="btn-card" href="https://premex-ri4gicpx-portal-proveedores-approuter.cfapps.us10.hana.ondemand.com/public/index.html#" rel="noopener">
+        Preregistro proveedores
+      </a>
+    </div>
+  </section>
+
+</body>
+</html>
